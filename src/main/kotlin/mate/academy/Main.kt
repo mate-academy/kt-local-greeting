@@ -4,7 +4,7 @@ fun greetUsers() {
     while (true) {
         println("Please enter a name (or press Enter to quit):")
         val name = readLine()
-        if (name.isNullOrBlank()) {
+        if (name.isNullOrEmpty()) {
             return
         }
         println("Hello, $name!")
